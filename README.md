@@ -2,7 +2,7 @@
 
 `@browsewiz/mcp` connects [Claude Code](https://www.anthropic.com/claude-code) to the [BrowseWiz](https://browsewiz.com) browser extension. Claude Code starts it as a local MCP server named `browsewiz`, the BrowseWiz extension connects to it, and Claude Code gets BrowseWiz's tools:
 
-- **Google Sheets**: list, create and delete spreadsheets; add, rename and delete worksheets; read, find, append, insert, update, upsert and delete rows; set column types and format cells (the BrowseWiz Spreadsheet tools).
+- **Google Sheets**: list, create and delete spreadsheets; add, rename and delete worksheets; read, find, append, insert, update, upsert and delete rows; set column types and format cells and worksheets (the BrowseWiz Spreadsheet tools).
 - **Google Calendar**: create, search, update and delete events in the BrowseWiz calendar.
 - **Browser**: open, navigate and list tabs in the BrowseWiz Tabs group, hand a task to the BrowseWiz browser agent (`browsewiz_browse`), or run a whole BrowseWiz chat on a tab (`browsewiz_chat`).
 - **`browsewiz_status`**: whether the extension is connected, its version, whether you are signed in, and which toolsets are switched on.
