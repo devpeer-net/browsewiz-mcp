@@ -1,0 +1,37 @@
+{
+  "name": "@browsewiz/mcp",
+  "version": "0.2.0",
+  "mcpName": "com.browsewiz/mcp",
+  "description": "Connects Claude Code to the BrowseWiz browser extension over MCP",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/devpeer-net/browsewiz-mcp.git"
+  },
+  "homepage": "https://browsewiz.com/docs/chat-plugins-and-tools/claude-code",
+  "type": "module",
+  "bin": {
+    "browsewiz-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc --noEmit && esbuild src/index.ts --bundle --platform=node --target=node20 --format=esm --packages=external --outfile=dist/index.js",
+    "test": "npm run build && vitest --run"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "ws": "^8.23.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/ws": "^8.18.1",
+    "esbuild": "^0.28.2",
+    "typescript": "^7.0.2",
+    "vitest": "^4.1.11"
+  }
+}

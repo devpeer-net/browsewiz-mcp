@@ -1,0 +1,31 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.browsewiz/mcp",
+  "title": "BrowseWiz",
+  "description": "Connects Claude Code to the BrowseWiz browser extension: browser agent, Google Sheets and Calendar",
+  "version": "0.2.0",
+  "websiteUrl": "https://browsewiz.com/docs/chat-plugins-and-tools/claude-code",
+  "repository": {
+    "url": "https://github.com/devpeer-net/browsewiz-mcp",
+    "source": "github",
+    "id": "1482464496"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@browsewiz/mcp",
+      "version": "0.2.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "BROWSEWIZ_TOKEN",
+          "description": "Connection token shown in BrowseWiz Options → Tools → Claude Code",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
